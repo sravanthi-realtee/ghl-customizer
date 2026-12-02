@@ -80,9 +80,8 @@
     },
     "NxLoq60TfQJ0yNAm3tK3": {
       "appName": "Realtee",
-      "appUrl": "",
-      "faviconUrl": "",
       "hideMenus": [
+        "sb_dashboard",
         "sb_payments",
         "sb_app-media"
       ]
