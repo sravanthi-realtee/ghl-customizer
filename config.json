@@ -101,7 +101,18 @@
       "textReplace": {
         "Opportunities": "Sales Pipeline",
         "Contacts": "Clients"
-      }
+      },
+      "showTabs": [
+        "Conversations > Manual Actions",
+        "Conversations > Trigger Links",
+        "Conversations > Analytics",
+        "Contacts > Custom Fields",
+        "Contacts > Companies",
+        "Sales Pipeline > Forecast",
+        "Automation > Global Workflow Settings",
+        "Sites > SEO",
+        "Sites > Analytics"
+      ]
     }
   },
   "users": {
